@@ -1,5 +1,4 @@
 function A = make_forward(P, Q, D, w)
-% MAKE_FORWARD  m-by-n sensitivity matrix, A_ij = exp(-dist_ij^2 / (2 w^2)).
 %   P: n-by-2 pixel centers, Q, D: m-by-2 sources/detectors,
 %   w: blur width in PIXELS.
     n = size(P,1);
