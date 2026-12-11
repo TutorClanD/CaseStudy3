@@ -98,3 +98,4 @@ for k = [1, kb, nl]
     imagesc(reshape(reg_recon(A, y, lams(k)), p, p));
     axis image; colormap(gray); title(sprintf('\\lambda = %g', lams(k)));
 end
+
